@@ -1,0 +1,361 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.t1{
+    
+    color:maroon;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.t2{
+    color:rgba(0, 0, 255, 0.502);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.t2 i {
+  color:black;
+}
+.navbar{
+    height: 70px;
+    background-color:#FFFFFF;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.t3{
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.t4{
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.t5{
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.t6{
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.t7{
+  color: black;
+  font-family: 'Times New Roman', Times, serif;
+}
+.t8{
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.t8 button{
+    height: 20px;
+    width:70px;
+    border-radius: 5px;
+}
+.content{
+    height: 2200px;
+    background-color: #FFFFFF;
+}
+.logo{
+    height: 350px;
+    background-image: url("classRoom/b1.jpg");
+    background-size: cover;
+}
+.c1{
+    margin-left: 50px;
+    margin-top: 50px;
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.of1{
+    padding-top: 2px;
+    color:white;
+    background-color: maroon;
+    width: 240px;
+    height: 60px;
+    border-radius: 10px;
+}
+.of2{
+    padding-top: 2px;
+    color:black;
+     background-color:yellow;
+    width: 240px;
+    height: 60px;
+    border-radius: 10px;
+}
+.of3{
+    padding-top: 2px;
+    color:white;
+     background-color: maroon;
+    width: 240px;
+    height: 60px;
+    border-radius: 10px;
+}
+.of4{
+    padding-top: 2px;
+    color:black;
+     background-color:yellow;
+    width: 240px;
+    height: 60px;
+    border-radius: 10px;
+}
+.offers{
+    display: flex;
+    justify-content: space-evenly;
+}
+.ct1{
+    color:black;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.cts1{
+    background-image: url("classRoom/cts1.png");
+    background-size: cover;
+    height: 160px;
+    width: 180px;
+    border-radius: 5px;
+}
+.cts2{
+    background-image: url("classRoom/cts2.jpeg");
+     background-size: cover;
+     height: 160px;
+    width: 180px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.cts3{
+    background-image: url("classRoom/cts3.jpg");
+     background-size: cover;
+     height: 160px;
+    width: 180px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.cts4{
+    background-image: url("classRoom/cts4.jpg");
+     background-size: cover;
+     height: 160px;
+    width: 180px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.cts5{
+    background-image: url("classRoom/cts5.png");
+     background-size: cover;
+     height: 160px;
+    width: 180px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.cts6{
+    background-image: url("classRoom/cts6.jpg");
+     background-size: cover;
+     height: 160px;
+    width: 180px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.cts{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.m1{
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px ;
+    border: 2px solid #EDEDED;
+}
+.m11{
+     margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/cts10.jpeg");
+    background-size: cover;
+}
+.m2{
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #EDEDED;
+
+}
+.m22{
+     margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct2.jpeg");
+    background-size: cover;
+
+}
+.m33one{
+      margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct3.jpeg");
+    background-size: cover;
+}
+.m3{
+    color:black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #EDEDED;
+}
+.menu1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.me21{
+    color:black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #EDEDED;
+}
+.me22{
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #EDEDED;
+}
+.me23{
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #EDEDED;
+}
+.menu2{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.m31{
+    color:black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #EDEDED;
+}
+.m32{
+    color:black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #EDEDED;
+}
+.menu3{
+    display: flex;
+    justify-content: space-evenly;
+}
+.m11{
+    margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct4.jpg");
+    background-size: cover;
+}
+.m33{
+    color:black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin-top: 50px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #EDEDED;
+}
+.me211{
+     margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct5.jpg");
+    background-size: cover;
+
+}
+.me222{
+     margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct6.jpg");
+    background-size: cover;
+}
+.me233{
+     margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct7.jpeg");
+    background-size: cover;
+}
+.s31{
+     margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct8.jpg");
+    background-size: cover;
+}
+.s32{
+     margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct9.jpg");
+    background-size: cover;
+}
+.s33{
+     margin-left: 20px;
+    margin-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-image: url("classRoom/ct2.jpeg");
+    background-size: cover;
+}
+.foot{
+    height: 180px;
+    background-color: #920034;
+}
+.f1{
+    color:yellow;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.f2{
+    color:white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.f3{
+    color:white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.f4{
+    color:white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.foot{
+    display: flex;
+    justify-content: space-evenly;
+}
